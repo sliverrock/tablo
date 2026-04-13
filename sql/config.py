@@ -1,0 +1,44 @@
+
+KEY_VALUE_NAME_DATABASE = "database"
+KEY_VALUE_NAME_USER = "user"
+KEY_VALUE_NAME_HOST = "host"
+KEY_VALUE_NAME_PORT = "port"
+KEY_VALUE_NAME_PASS = "password"
+
+# db_standart_connect_params = {
+#     KEY_VALUE_NAME_USER: 'test_user',
+#     KEY_VALUE_NAME_PASS: 'sadmin',
+#     KEY_VALUE_NAME_DATABASE: 'test_db',
+#     KEY_VALUE_NAME_HOST: '192.168.6.255',
+#     KEY_VALUE_NAME_PORT: '5432'
+# }
+
+db_standart_connect_params = {
+    KEY_VALUE_NAME_USER: 'sadmin',
+    KEY_VALUE_NAME_PASS: 'sadmin',
+    KEY_VALUE_NAME_DATABASE: 'postgres',
+    KEY_VALUE_NAME_HOST: '192.168.210.200',  # job
+    # KEY_VALUE_NAME_HOST: '192.168.31.37',  # home
+    KEY_VALUE_NAME_PORT: '5432'
+}
+db_assembly_connect_params_vrn = {
+    KEY_VALUE_NAME_USER: 'postgres',
+    KEY_VALUE_NAME_PASS: '2IGOV6EEPOSTGRES',
+    KEY_VALUE_NAME_DATABASE: 'assemblyproduction',
+    KEY_VALUE_NAME_HOST: '192.168.5.201',
+    KEY_VALUE_NAME_PORT: '5432'
+}
+db_assembly_connect_params_kz = {
+    KEY_VALUE_NAME_USER: 'postgresadmin',
+    KEY_VALUE_NAME_PASS: 'FSB-gtk_2024!',
+    KEY_VALUE_NAME_DATABASE: 'mes_database_2',
+    KEY_VALUE_NAME_HOST: '192.168.210.11',
+    KEY_VALUE_NAME_PORT: '5432'
+}
+# db_assembly_connect_params = {
+#     KEY_VALUE_NAME_USER: 'postgresadmin',
+#     KEY_VALUE_NAME_PASS: 'FSB-gtk_2024!',
+#     KEY_VALUE_NAME_DATABASE: 'mes_database',
+#     KEY_VALUE_NAME_HOST: '192.168.210.11',
+#     KEY_VALUE_NAME_PORT: '5432'
+# }

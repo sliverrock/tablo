@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+myprojectenv/
+
+# Logs
+log/
+*.log
+
+# C environment
+*.so
+
+# IDEs
+.idea/
+.vscode/
+
+# Environment variables
+.env
